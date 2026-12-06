@@ -17,7 +17,7 @@ Final Design Report | CS 5001 | Fall 2026
 
 ## 1. Team Names, Advisor and Abstract
 
-Team: Jal Patel, Jay Natarajan. Advisor: [advisor name].
+Team: Jal Patel, Jay Natarajan. Advisor: Adelle Wright, adelle.wright@wisc.edu
 
 Abstract (353 ASCII characters): Financial literacy web app for early earners (18-30). Short lessons in four modules (financial basics, basic investing, advanced investing, major milestones) teach budgeting, saving and investing. A calculator uses your own numbers without storing them, and real stock data with red flags and practice picks support learning. Education only, not advice.
 
