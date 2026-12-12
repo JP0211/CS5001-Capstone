@@ -82,7 +82,7 @@ Uploaded to Canvas as PDFs, not committed (they contain peer ratings).
 
 ## 8. Professional Biographies
 
-[Jal Patel](Self_Assessment-JalPatel.pdf), [Jay Natarajan](jaynatarajan.md) 
+[Jal Patel](Self_Assessment-JalPatel.pdf), [Jay Natarajan](JayNatarajan.md) 
 
 ## 9. Budget
 
